@@ -25,6 +25,10 @@ export class AccountListComponent implements OnInit {
     });
   }
 
+  addAccount() {
+    this.router.navigate(['add']);
+  }
+
   accountDetails(id: number) {
     this.router.navigate(['details', id]);
   }
