@@ -1,0 +1,24 @@
+<div class="container">
+  <h3 class="text-center">Account Details</h3>
+  <div>
+    <div>
+      <label><strong>First Name: </strong></label> {{ account.firstName }}
+    </div>
+    <div>
+      <label><strong>Last Name: </strong></label> {{ account.lastName }}
+    </div>
+    <div>
+      <label><strong>CIN: </strong></label> {{ account.cin }}
+    </div>
+    <div>
+      <label><strong>Account Number: </strong></label> {{ account.accountNumber }}
+    </div>
+    <div>
+      <label><strong>Agency: </strong></label> {{ account.agency }}
+    </div>
+    <div>
+      <label><strong>Amount: </strong></label> {{ account.amount }}
+    </div>
+  </div>
+  <button class="btn btn-primary" (click)="goToAccountList()" style="margin-top: 20px">Back to List</button>
+</div>

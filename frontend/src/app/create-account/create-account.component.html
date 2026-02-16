@@ -1,0 +1,43 @@
+<div class="container">
+  <h2 class="text-center">Create Account</h2>
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label>First Name</label>
+      <input type="text" class="form-control" id="firstName"
+        [(ngModel)]="account.firstName" name="firstName" required>
+    </div>
+
+    <div class="form-group">
+      <label>Last Name</label>
+      <input type="text" class="form-control" id="lastName"
+        [(ngModel)]="account.lastName" name="lastName" required>
+    </div>
+
+    <div class="form-group">
+      <label>CIN</label>
+      <input type="text" class="form-control" id="cin"
+        [(ngModel)]="account.cin" name="cin" required>
+    </div>
+
+    <div class="form-group">
+      <label>Account Number</label>
+      <input type="text" class="form-control" id="accountNumber"
+        [(ngModel)]="account.accountNumber" name="accountNumber" required>
+    </div>
+
+    <div class="form-group">
+      <label>Agency</label>
+      <input type="text" class="form-control" id="agency"
+        [(ngModel)]="account.agency" name="agency" required>
+    </div>
+
+    <div class="form-group">
+      <label>Amount</label>
+      <input type="number" class="form-control" id="amount"
+        [(ngModel)]="account.amount" name="amount" required>
+    </div>
+
+    <button class="btn btn-success" type="submit">Submit</button>
+    <button class="btn btn-danger" type="button" (click)="goToAccountList()" style="margin-left: 10px">Cancel</button>
+  </form>
+</div>
